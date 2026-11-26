@@ -1,0 +1,20 @@
+# 构建产物（本机中间文件，几十兆，不推仓库）
+build/
+cmake-build-*/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+
+# IDE 本地配置
+.idea/
+.vscode/
+*.ioc.bak
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
